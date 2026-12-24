@@ -186,7 +186,7 @@ Status: Belum dikerjakan.
 
 ### Posisi Saat Ini
 
-- Fase 0: Selesai.
+- Fase 0: Tidak selesai sepenuhnya (Aktivasi Google Cloud Platform (GCP) ditunda ke Fase 2).
 - Fase 1.1: Sedang berlangsung.
 - PostgreSQL 17: Berjalan menggunakan Docker.
 - Dataset Olist: Dipilih dan diunduh.
