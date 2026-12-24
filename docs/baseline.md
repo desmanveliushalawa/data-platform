@@ -113,3 +113,37 @@ pipeline data yang terstruktur dan idempoten.
 
 Baseline ini akan digunakan sebagai pembanding
 untuk mengevaluasi perkembangan pada Fase 1.
+
+# Project Baseline
+
+## Dataset Decision
+
+Selected dataset: Brazilian E-Commerce Public Dataset by Olist
+
+Previous dataset: AIS
+
+### Reason
+
+Olist was selected because it provides multiple relational
+tables suitable for practicing intermediate and advanced SQL.
+
+The dataset supports:
+
+- JOIN
+- CTE
+- Window functions
+- Aggregations
+- Data ingestion
+- ETL pipelines
+
+### License
+
+License: CC BY-NC-SA 4.0
+
+Source:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The dataset will be used for non-commercial educational
+and portfolio purposes.
+
+Raw dataset files will not be committed to GitHub.
